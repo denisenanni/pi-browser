@@ -10,7 +10,7 @@ const StudioPage = lazy(() => import('./studio/StudioPage.tsx').then((m) => ({ d
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <BrowserRouter basename="/pi-studio">
+    <BrowserRouter basename="/pi-browser">
       <Suspense>
         <Routes>
           <Route path="/" element={<LandingPage />} />
