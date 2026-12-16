@@ -1,17 +1,15 @@
-# Pi Studio
+# Pi Browser
 
 Explore, learn, and create with Sonic Pi — in your browser.
 
-**Live site:** https://denisenanni.github.io/pi-studio/
+**Live site:** https://denisenanni.github.io/pi-browser/
 
 ---
 
-## What is Pi Studio?
+## What is Pi Browser?
 
-Pi Studio is two tools in one:
+Pi Browser is an interactive reference for all Sonic Pi sounds, synths, FX, scales, chords, and utilities. Click anything to hear it, adjust parameters, and copy the generated Sonic Pi code snippet.
 
-- **Browser** — an interactive reference for all Sonic Pi sounds, synths, FX, scales, chords, and utilities. Click anything to hear it, adjust parameters, and copy the generated Sonic Pi code snippet.
-- **Studio** — a visual DAW-like composer. Build loops with a piano roll, chain FX, tweak per-note parameters, and export a ready-to-run `.rb` file directly into Sonic Pi.
 
 ---
 
@@ -38,22 +36,6 @@ Pi Studio is two tools in one:
 | `C` | Copy current snippet to clipboard |
 
 Shortcuts work on all tabs.
-
----
-
-## Studio
-
-The Studio lets you compose multi-loop Sonic Pi programs visually. Select notes on a piano roll, dial in synth and FX settings, and the code output panel updates in real time. When you're done, export a `.rb` file and run it directly in Sonic Pi.
-
-Key features:
-
-- Piano roll note editing per loop
-- Multiple loops with sync modes: Auto, Sync To (another loop), Free
-- Per-note parameters: cutoff, attack, decay, sustain, release, amp
-- FX chain per loop — up to 3 FX, each with its own mix and parameter controls
-- Live code generation — the output panel reflects every change instantly
-- Export `.rb` — downloads a ready-to-run Sonic Pi file
-- Undo / redo
 
 ---
 
